@@ -1,0 +1,6 @@
+{
+  "name": "SupportPro",
+  "description": "Comprehensive technical support and helpdesk management platform with ticket tracking, live chat, knowledge base, customer and agent operations, SLA monitoring, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
